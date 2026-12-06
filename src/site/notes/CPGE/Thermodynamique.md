@@ -50,7 +50,7 @@
 - ==Loi Laplace== -> démo avex $S_{GP}$ ==transfo adia rév==, $P_1V_1^{\gamma}=P_2V_2^{\gamma}$ (2 autres retrouvées avec PV=nRT) donne $\frac{P}{\mu^{\gamma}}=cste$ 
 - $\delta Q=\Phi dt$ flux thermique, $\delta W=Pdt$ puiss reçu sys
 - $dH=dQ+VdP=dQ$ si isobare $dU=dW+dQ=-PdV+C_VdT$ 
-- Carré thermo Born -> dX = $\pm$ dcoin op * adj
+- Carré thermo Born -> dX = $\pm$ dcoin op * adj, Good physicists have studied under very fine teachers
 
 ##### Coefficients thermoélastques:
 - $\alpha$ dilatat° isoP -> $\alpha=\frac1V (\frac{dV}{dT})_P$
