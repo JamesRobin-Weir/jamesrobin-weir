@@ -2,18 +2,23 @@
 <style>
 .smiles-structure {
     display: block;
-    width: fit-content;
+    box-sizing: border-box;
+    width: 340px;
     max-width: 100%;
     margin: 1rem auto;
-    padding: 12px;
-    background: white;
+    padding: 10px;
+    background: #ffffff;
     border-radius: 6px;
 }
 
-.smiles-structure svg {
-    display: block;
-    max-width: 100%;
-    height: auto;
+.smiles-structure > svg {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 320px !important;
+    min-height: 120px;
+    margin: 0 auto;
+    overflow: visible;
 }
 </style>
 
@@ -22,48 +27,64 @@
 <script>
 (function () {
     function renderSmiles() {
-        console.log("[SMILES] Component loaded");
-
         if (typeof SmilesDrawer === "undefined") {
             console.error("[SMILES] Library not loaded");
             return;
         }
 
-        document.querySelectorAll("pre > code.language-smiles")
-            .forEach(function (block) {
-                const smiles = block.textContent.trim();
-                const container = document.createElement("div");
-                container.className = "smiles-structure";
+        const blocks = document.querySelectorAll(
+            "pre > code.language-smiles"
+        );
 
-                const svg = document.createElementNS(
-                    "http://www.w3.org/2000/svg", "svg"
+        blocks.forEach(function (block, index) {
+            const smiles = block.textContent.trim();
+            const pre = block.closest("pre");
+
+            if (!smiles || !pre) return;
+
+            const container = document.createElement("div");
+            container.className = "smiles-structure";
+
+            const svg = document.createElementNS(
+                "http://www.w3.org/2000/svg", "svg"
+            );
+
+            svg.id = "smiles-molecule-" + index;
+            svg.setAttribute("width", "320");
+            svg.setAttribute("height", "220");
+            svg.setAttribute("role", "img");
+            svg.setAttribute("aria-label", smiles);
+            svg.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+
+            container.appendChild(svg);
+            pre.after(container);
+
+            try {
+                const drawer = new SmilesDrawer.SmiDrawer({
+                    width: 320,
+                    height: 220,
+                    padding: 15,
+                    compactDrawing: false
+                });
+
+                drawer.draw(
+                    smiles,
+                    "#" + svg.id,
+                    "light",
+                    function () {
+                        pre.remove();
+                        console.log("[SMILES] Rendered:", smiles);
+                    },
+                    function (error) {
+                        container.remove();
+                        console.error("[SMILES] Error:", error);
+                    }
                 );
-
-                svg.setAttribute("role", "img");
-                svg.setAttribute("aria-label", smiles);
-                container.appendChild(svg);
-
-                try {
-                    SmilesDrawer.parse(
-                        smiles,
-                        function (tree) {
-                            const drawer = new SmilesDrawer.SvgDrawer({
-                                width: 300,
-                                height: 200
-                            });
-
-                            drawer.draw(tree, svg, "light");
-                            block.parentElement.replaceWith(container);
-                            console.log("[SMILES] Rendered:", smiles);
-                        },
-                        function (error) {
-                            console.error("[SMILES] Parse error:", error);
-                        }
-                    );
-                } catch (error) {
-                    console.error("[SMILES] Rendering error:", error);
-                }
-            });
+            } catch (error) {
+                container.remove();
+                console.error("[SMILES] Error:", error);
+            }
+        });
     }
 
     if (document.readyState === "loading") {
@@ -73,4 +94,3 @@
     }
 })();
 </script>
-
