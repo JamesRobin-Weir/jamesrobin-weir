@@ -29,7 +29,7 @@ For the **microporous polyethylene/silica Daramic separators commonly cited in f
 
 For industrial battery separator families from Daramic/DARAK, the manufacturer describes them more generally as sub-micron microporous materials rather than giving one universal value. One DARAK industrial datasheet says the **average pore diameter is below 1 µm**, with **90% of pores between 0.3 and 0.8 µm**, and another DARAK 9000 sheet lists **0.6 µm average pore size**. ([Daramic](https://www.daramic.com/storage/wysiwyg/DARAK%20for%20Flooded%20Batteries.pdf "DARAK Separator for Flooded Industrial Batteries"))
 
-![AIBN_Daramic_SEM 1.png](/img/user/UQ%20AIBN%20Zinc-Bromine%20Batteries/AIBN_Daramic_SEM%201.png)
+![AIBN_Daramic_SEM.png](/img/user/UQ%20AIBN%20Zinc-Bromine%20Batteries/AIBN_Daramic_SEM.png)
 FE-SEM micrographs of a) the surface; b) the cross-sectional area of a Daramic membrane
 
 ### Membrane modification
@@ -46,7 +46,7 @@ _Source : 10.1016/j.jpowsour.2012.11.033_
 
 #### Carbon Nanotube (CNT) filling
 
-In order to limite the bromine diffusion, CNTs are added in the fill of the pores of the Daramic membrane to inhibit the crossover of bromine species, with [[UQ AIBN Zinc-Bromine Batteries/AIBN - Nafion Membranes\|nafion]] ionomer as the pore filling agent.
+In order to limite the bromine diffusion, CNTs are added in the fill of the pores of the Daramic membrane to inhibit the crossover of bromine species, with [[UQ AIBN Zinc-Bromine Batteries/Nafion Membranes\|nafion]] ionomer as the pore filling agent.
 
 ---
 

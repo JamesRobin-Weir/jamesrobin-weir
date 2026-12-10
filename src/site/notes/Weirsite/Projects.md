@@ -13,12 +13,12 @@
 
 ### [[UQ AIBN Zinc-Bromine Batteries/Project - Research Internship MOF aSEIs for zinc bromine flow batteries\|Project - Research Internship MOF aSEIs for zinc bromine flow batteries]]
 
-Building on previous research projects, this 5 month research placement aims to investigate the effects of metal organic framework (MOF) coatings on the separator as well as the anode in a Zinc Bromine Rechargeable Battery ([[UQ AIBN Zinc-Bromine Batteries/AIBN - Zinc–Bromine Rechargeable Batteries - Nano-Micro Letters\|ZBRB]]) system.
+Building on previous research projects, this 5 month research placement aims to investigate the effects of metal organic framework (MOF) coatings on the separator as well as the anode in a Zinc Bromine Rechargeable Battery ([[UQ AIBN Zinc-Bromine Batteries/Zinc–Bromine Rechargeable Batteries - Nano-Micro Letters\|ZBRB]]) system.
 
-- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Bromine complexing agents\|Bromine complexing agents]]
-- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Porosity Measurement and Adsorption Isotherms\|Porosity Measurement]]
-- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Nafion Membranes\|Nafion Membranes]]
-- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Raman Spectroscopy\|Raman Specroscopy]]
+- [[UQ AIBN Zinc-Bromine Batteries/Bromine complexing agents\|Bromine complexing agents]]
+- [[UQ AIBN Zinc-Bromine Batteries/Porosity Measurement and Adsorption Isotherms\|Porosity Measurement]]
+- [[UQ AIBN Zinc-Bromine Batteries/Nafion Membranes\|Nafion Membranes]]
+- [[UQ AIBN Zinc-Bromine Batteries/Raman Spectroscopy\|Raman Specroscopy]]
 
 ## **Chimie ParisTech - ENSCP**
 
