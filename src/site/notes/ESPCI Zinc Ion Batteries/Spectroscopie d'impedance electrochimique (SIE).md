@@ -34,7 +34,7 @@ En coordonnées polaires on graphe $Ze^{i\theta}$ directement, ou sinon on peut 
 _Fig. : Graphe de l’impédance en coordonnées cartésiennes_
 
 - **Diagramme de Nyquist** -> norme de l'impédance $Z$ et l'angle de phase $\theta$ en fonction de la fréquence imposée
-  ![Nyquist_Bode.png](/img/user/AIBN%20Zinc-Bromine%20Batteries/Nyquist_Bode.png)
+  ![Nyquist_Bode.png](/img/user/UQ%20AIBN%20Zinc-Bromine%20Batteries/Nyquist_Bode.png)
   Cela permet de faire un modèle électrique (circuit), puis de faire du fitting pour déterminer les valeurs des composantes (voir ce [site de fitting](https://app.circuitfitting.net/tools/fitting))
 
 ---

@@ -9,7 +9,7 @@
 
 ## **Enhancing aqueous Zinc-ion batteries**
 
-![Dendrites_MVC.png](/img/user/CPT/Dendrites_MVC.png)
+![Dendrites_MVC.png](/img/user/Chimie%20ParisTech/Dendrites_MVC.png)
 _Fig. 1 : Dendrites dans une batterie zinc de Prof. Rong Kou, MVC 13 Awards Gallery_
 
 Auteurs : Samir BERRADA, Mia BOURGEOIS, João Pedro CINTO DENARDI, Patricia DE OLIVEIRA MORAIS NAKAJIMA, Pierre HAÏOUN, James ROBIN-WEIR

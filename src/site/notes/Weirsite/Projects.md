@@ -11,14 +11,14 @@
 
 ## **University of Queensland - AIBN**
 
-### [[AIBN Zinc-Bromine Batteries/Project - Research Internship MOF aSEIs for zinc bromine flow batteries\|Project - Research Internship MOF aSEIs for zinc bromine flow batteries]]
+### [[UQ AIBN Zinc-Bromine Batteries/Project - Research Internship MOF aSEIs for zinc bromine flow batteries\|Project - Research Internship MOF aSEIs for zinc bromine flow batteries]]
 
-Building on previous research projects, this 5 month research placement aims to investigate the effects of metal organic framework (MOF) coatings on the separator as well as the anode in a Zinc Bromine Rechargeable Battery ([[AIBN Zinc-Bromine Batteries/AIBN - Zinc–Bromine Rechargeable Batteries - Nano-Micro Letters\|ZBRB]]) system.
+Building on previous research projects, this 5 month research placement aims to investigate the effects of metal organic framework (MOF) coatings on the separator as well as the anode in a Zinc Bromine Rechargeable Battery ([[UQ AIBN Zinc-Bromine Batteries/AIBN - Zinc–Bromine Rechargeable Batteries - Nano-Micro Letters\|ZBRB]]) system.
 
-- [[AIBN Zinc-Bromine Batteries/AIBN - Bromine complexing agents\|Bromine complexing agents]]
-- [[AIBN Zinc-Bromine Batteries/AIBN - Porosity Measurement and Adsorption Isotherms\|Porosity Measurement]]
-- [[AIBN Zinc-Bromine Batteries/AIBN - Nafion Membranes\|Nafion Membranes]]
-- [[AIBN Zinc-Bromine Batteries/AIBN - Raman Spectroscopy\|Raman Specroscopy]]
+- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Bromine complexing agents\|Bromine complexing agents]]
+- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Porosity Measurement and Adsorption Isotherms\|Porosity Measurement]]
+- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Nafion Membranes\|Nafion Membranes]]
+- [[UQ AIBN Zinc-Bromine Batteries/AIBN - Raman Spectroscopy\|Raman Specroscopy]]
 
 ## **Chimie ParisTech - ENSCP**
 
@@ -34,7 +34,7 @@ This project, carried out for the IMAP laboratory at ESPCI over a six-month peri
 
 ### Transdisciplinary Project : Green and sustainable chemistry, towards a better periodic table for the Right Chemistry
 
-![Tableau_PTD.png](/img/user/CPT/Tableau_PTD.png)
+![Tableau_PTD.png](/img/user/Chimie%20ParisTech/Tableau_PTD.png)
 A six-month project focusing on the history of the periodic table and its adaptation to the needs of scientists working within the context of the sustainable transition in chemistry (green chemistry), carried out for Veolia France.
 
 - Coding of an [interactive website](https://projet-colibri.github.io/) as part of the _Green Chemistry and the Periodic Table_ project, based on a synthesis of academic sources

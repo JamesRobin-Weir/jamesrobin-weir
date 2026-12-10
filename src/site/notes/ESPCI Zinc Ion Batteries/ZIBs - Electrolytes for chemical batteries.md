@@ -38,6 +38,6 @@ An important phenomenon present in MIBs with organic electrolytes is the formati
 **Further reading :**
 
 - For zinc ion electrolytes, see [[ESPCI Zinc Ion Batteries/ZIBs - Electrolytes for chemical batteries\|electrolytes for ZIBs]]
-- For zinc bromine catholyte/anolyte, see [[AIBN Zinc-Bromine Batteries/AIBN - Electrolytes for Zinc Bromine Batteries\|electrolytes for ZBRBs]]
+- For zinc bromine catholyte/anolyte, see [[UQ AIBN Zinc-Bromine Batteries/AIBN - Electrolytes for Zinc Bromine Batteries\|electrolytes for ZBRBs]]
 
 ---

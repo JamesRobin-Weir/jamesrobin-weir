@@ -43,7 +43,7 @@ L'exposition énergétique est 4 fois la production annuelle (540 TWh) et de 70%
 
 ## Zenon
 
-![Importations_energetiques_europe.png](/img/user/CPT/Importations_energetiques_europe.png)
+![Importations_energetiques_europe.png](/img/user/Chimie%20ParisTech/Importations_energetiques_europe.png)
 _Figure - Dépendances aux importations énergétiques des pays de l’Union européenne en 2023 (Eurostat, 2024)_
 
 ## Game changer
