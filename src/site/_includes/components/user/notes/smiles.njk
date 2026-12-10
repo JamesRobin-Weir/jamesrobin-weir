@@ -1,0 +1,75 @@
+
+<style>
+  .smiles-structure {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 1rem auto;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 6px;
+  }
+
+  .smiles-structure svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const blocks = document.querySelectorAll(
+    "pre > code.language-smiles"
+  );
+
+  if (!blocks.length) return;
+
+  const script = document.createElement("script");
+  script.src = "/img/vendor/smiles-drawer.min.js";
+
+  script.onload = function () {
+    blocks.forEach(function (block) {
+      const smiles = block.textContent.trim();
+
+      if (!smiles) return;
+
+      SmilesDrawer.parse(
+        smiles,
+        function (tree) {
+          const container = document.createElement("div");
+          container.className = "smiles-structure";
+
+          const svg = document.createElementNS(
+            "http://www.w3.org/2000/svg", "svg"
+          );
+
+          svg.setAttribute("role", "img");
+          svg.setAttribute("aria-label", smiles);
+          container.appendChild(svg);
+
+          const drawer = new SmilesDrawer.SvgDrawer({
+            width: 300,
+            height: 200,
+            padding: 15,
+            compactDrawing: false
+          });
+
+          try {
+            drawer.draw(tree, svg, "light");
+            block.parentElement.replaceWith(container);
+          } catch (error) {
+            console.error("SMILES rendering failed:", error);
+          }
+        },
+        function (error) {
+          console.error("Invalid SMILES:", smiles, error);
+        }
+      );
+    });
+  };
+
+  document.head.appendChild(script);
+});
+</script>
+
