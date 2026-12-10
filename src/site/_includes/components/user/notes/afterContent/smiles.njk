@@ -1,0 +1,76 @@
+
+<style>
+.smiles-structure {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 1rem auto;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+}
+
+.smiles-structure svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+</style>
+
+<script src="/img/vendor/smiles-drawer.min.js"></script>
+
+<script>
+(function () {
+    function renderSmiles() {
+        console.log("[SMILES] Component loaded");
+
+        if (typeof SmilesDrawer === "undefined") {
+            console.error("[SMILES] Library not loaded");
+            return;
+        }
+
+        document.querySelectorAll("pre > code.language-smiles")
+            .forEach(function (block) {
+                const smiles = block.textContent.trim();
+                const container = document.createElement("div");
+                container.className = "smiles-structure";
+
+                const svg = document.createElementNS(
+                    "http://www.w3.org/2000/svg", "svg"
+                );
+
+                svg.setAttribute("role", "img");
+                svg.setAttribute("aria-label", smiles);
+                container.appendChild(svg);
+
+                try {
+                    SmilesDrawer.parse(
+                        smiles,
+                        function (tree) {
+                            const drawer = new SmilesDrawer.SvgDrawer({
+                                width: 300,
+                                height: 200
+                            });
+
+                            drawer.draw(tree, svg, "light");
+                            block.parentElement.replaceWith(container);
+                            console.log("[SMILES] Rendered:", smiles);
+                        },
+                        function (error) {
+                            console.error("[SMILES] Parse error:", error);
+                        }
+                    );
+                } catch (error) {
+                    console.error("[SMILES] Rendering error:", error);
+                }
+            });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", renderSmiles);
+    } else {
+        renderSmiles();
+    }
+})();
+</script>
+
