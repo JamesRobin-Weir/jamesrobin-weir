@@ -5,7 +5,6 @@
 ---
 # [[Weirsite/Projects\|Projects]] | {{CPGE|Classes Préparatoires (CPGE)}} | [CV](https://github.com/JamesRobin-Weir/jamesrobin-weir/blob/main/src/site/CV_James_Robin-Weir.pdf)
 ---
-# James Robin-Weir
 
 ![JRW_headshot.png\|200](/img/user/Weirsite/JRW_headshot.png)
 
