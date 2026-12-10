@@ -7,7 +7,7 @@
 # {{Home Page| Home}} | {{Projects}} | {{CPGE|Classes Préparatoires (CPGE)}} | [CV](https://github.com/JamesRobin-Weir/jamesrobin-weir/blob/main/src/site/CV_James_Robin-Weir.pdf)
 ***
 
-# Chimie Organique 1A Chimie ParisTech
+## Chimie Organique 1A
 - Substrat -> réactif utilisée comme socle sur laquelle on dépose d'autres réactifs afin de provoquer la R° $\chi$ 
 - C=C endo/exo cyclique -> 
 ![markup_1000050796.png](/img/user/markup_1000050796.png)
