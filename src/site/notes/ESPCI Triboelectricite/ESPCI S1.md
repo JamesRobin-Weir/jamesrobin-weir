@@ -54,7 +54,7 @@ On voit qu'il y a une décharge rapide initiale avec l'arrivée de la tête de l
 
 ## Glissement dans un capillaire plastique (27 novembre)
 
-Dans le cadre de ce stage on souhaite plus particulièrement s'intéresser au cas du passage des gouttes dans des fins capillaires, avec un [[ESPCI Triboelectricite/ESPCI - Taylor flow regime\|flux de type Taylor]].
+Dans le cadre de ce stage on souhaite plus particulièrement s'intéresser au cas du passage des gouttes dans des fins capillaires, avec un [[ESPCI Triboelectricite/Taylor flow regime\|flux de type Taylor]].
 
 Pour cela j'ai réalisé un montage similaire en remplaçant la plaque par une pipette plastique coupée aux deux extrémités, sans traitement hydrophobe en surface.
 
