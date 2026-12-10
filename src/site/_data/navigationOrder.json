@@ -1,10 +1,12 @@
 {
   "/": [
     "Weirsite",
-    "CPGE Fiches",
-    "AIBN Zinc-Bromine Batteries",
+    "CPGE",
+    "Chimie ParisTech",
+    "ESPCI",
     "ESPCI Zinc Ion Batteries",
-    "ESPCI Triboelectricite"
+    "ESPCI Triboelectricite",
+    "UQ AIBN Zinc-Bromine Batteries"
   ],
   "/Weirsite": [
     "EE DAYS",
@@ -12,7 +14,7 @@
     "My carbon footprint",
     "Projects"
   ],
-  "/CPGE Fiches": [
+  "/CPGE": [
     "CPGE",
     "Diffusion",
     "Electricité",
@@ -30,23 +32,24 @@
     "Rapports des Jurys - Épreuve Écrite d'Anglais",
     "Références Anglophones",
     "Thermodynamique",
+    "Trigonometry",
     "Typical Mines Télécom Presentation"
   ],
-  "/AIBN Zinc-Bromine Batteries": [
-    "AIBN - .NET framework 3.5 install on windows 10",
-    "AIBN - Bromine complexing agents",
-    "AIBN - Electrochemical impedance spectroscopy (EIS)",
-    "AIBN - Electrolytes for Zinc Bromine Batteries",
-    "AIBN - Nafion Membranes",
-    "AIBN - Porosity Measurement",
-    "AIBN - Protocol UV-vis Bromine Crossover Quantification",
-    "AIBN - Raman Spectroscopy",
-    "AIBN - Xingchen Yang",
-    "AIBN - ZBRB Separator",
-    "AIBN - Zeta Potential",
-    "AIBN - Zinc coordination polymer glass MOF",
-    "AIBN - Zinc–Bromine Rechargeable Batteries - Nano-Micro Letters",
-    "Project - Research Internship MOF aSEIs for zinc bromine flow batteries"
+  "/Chimie ParisTech": [
+    "Cours",
+    "DFT",
+    "Polymeres Tableau Recapitulatif"
+  ],
+  "/Chimie ParisTech/Cours": [
+    "Cristallographie",
+    "Maths CPT",
+    "Orga Synthèse et réactivite",
+    "PCI Interfaces",
+    "Spectroscopie Résonance Magnétique Nucléaire (RMN)"
+  ],
+  "/ESPCI": [
+    "Deep Learning",
+    "Reunion DD"
   ],
   "/ESPCI Zinc Ion Batteries": [
     "Accumulateur",
@@ -61,8 +64,7 @@
     "Spectroscopie d'impedance electrochimique (SIE)",
     "Transmission Electron Microscopy",
     "ZIB -  ZInc Ion Electrolytes",
-    "ZIBs - Electrolytes for chemical batteries",
-    "ZIBs - Isothermes d'adsorption"
+    "ZIBs - Electrolytes for chemical batteries"
   ],
   "/ESPCI Triboelectricite": [
     "ESPCI - Potential Zeta",
@@ -71,5 +73,29 @@
     "Fiji Is Just ImageJ",
     "Soft matter",
     "Wetting"
+  ],
+  "/UQ AIBN Zinc-Bromine Batteries": [
+    "AIBN - .NET framework 3.5 install on windows 10",
+    "AIBN - Battery Polarisation",
+    "AIBN - Bromine complexing agents",
+    "AIBN - Double layer and zeta potential",
+    "AIBN - Electrochemical impedance spectroscopy (EIS)",
+    "AIBN - Electrochemical impedance spectroscopy (EIS) for battery systems",
+    "AIBN - Electrolytes for Zinc Bromine Batteries",
+    "AIBN - How to compare battery cells ?",
+    "AIBN - MOFs for flow batteries",
+    "AIBN - Nafion Membranes",
+    "AIBN - Porosity Measurement",
+    "AIBN - Porosity Measurement and Adsorption Isotherms",
+    "AIBN - Protocol UV-vis Bromine Crossover Quantification",
+    "AIBN - Raman Spectroscopy",
+    "AIBN - RFB Glossary",
+    "AIBN - RFB Glossary 1",
+    "AIBN - Scanning Electron Microscopy",
+    "AIBN - Voltage drop",
+    "AIBN - Xingchen Yang",
+    "AIBN - ZBRB Separator",
+    "AIBN - Zinc–Bromine Rechargeable Batteries - Nano-Micro Letters",
+    "Project - Research Internship MOF aSEIs for zinc bromine flow batteries"
   ]
 }
