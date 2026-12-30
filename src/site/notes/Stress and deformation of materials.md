@@ -10,7 +10,8 @@ In the field of [[ESPCI Triboelectricite/Soft matter\|soft matter]] stress can b
 - Poisson ratio -> 
 
 ## Linear Continuum mechanics
-Varying shape and varying volume take wildly different energies. For example water, which is easily deformable, is nigh incompressible. Thus : $$\varepsilon=\text{vol}(\varepsilon)+\text{dev}(\varepsilon) \space \space \text{and}\space \space \sigma=\text{vol}(\sigma)+\text{dev}(\sigma)$$ For small deformations : 
+Varying shape and varying volume take wildly different energies. For example water, which is easily deformable, is nigh incompressible. Thus : 
+$$\varepsilon=\text{vol}(\varepsilon)+\text{dev}(\varepsilon) \space \space \text{and}\space \space \sigma=\text{vol}(\sigma)+\text{dev}(\sigma)$$ For small deformations : 
 $$\varepsilon = 
 \begin{pmatrix}
 e_{11} & e_{12} & e_{13} \\
@@ -41,7 +42,8 @@ $$\text{vol}(\varepsilon) =
 1 & 0 & 0 \\
 0 & 1 & 0 \\
 0 & 0 & 1
-\end{pmatrix} = \frac13 \text{Tr}(\varepsilon) I_3$$ $$\text{dev}(\varepsilon)=\varepsilon - \frac13 \text{Tr}(\varepsilon) \begin{pmatrix}
+\end{pmatrix} = \frac13 \text{Tr}(\varepsilon) I_3$$ 
+$$\text{dev}(\varepsilon)=\varepsilon - \frac13 \text{Tr}(\varepsilon) \begin{pmatrix}
 1 & 0 & 0 \\
 0 & 1 & 0 \\
 0 & 0 & 1
@@ -51,7 +53,8 @@ The $\frac13 \text{Tr}(\varepsilon)$ term is interpreted as pressure p, a scalar
 Since resistance to volumetric and deviatoric deformation is not the same for 3D materials, $\sigma=E\varepsilon$. Thus we introduce $E_{vol}$ and $E_{dev}$ : in mechanics they use the bulk modulus $K=\frac13 E_{vol}$ and the sheer modulus $G=\frac12 E_{dev}$. Thus $\sigma=3K \text{vol}(\varepsilon)+2G \text{dev}(\varepsilon)$. 
 
 ### Voigt notation
-If we develop the matrix relationship between $\sigma$ and $\varepsilon$, a system of 9 equations can be reduced to 6 by symmetry of the matrices. Thus the component column vectors of  $\sigma$ and $\varepsilon$ can be written as : $$\begin{bmatrix}
+If we develop the matrix relationship between $\sigma$ and $\varepsilon$, a system of 9 equations can be reduced to 6 by symmetry of the matrices. Thus the component column vectors of  $\sigma$ and $\varepsilon$ can be written as : 
+$$\begin{bmatrix}
 \sigma_{11} \\
 \sigma_{22} \\
 \sigma_{33} \\
