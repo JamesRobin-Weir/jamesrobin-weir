@@ -50,6 +50,7 @@
 - Pascal $\rightarrow$ p parmi n = p-1 parmi n-1 + p parmi n-1 mitose ++
 - ==Operations licites inégalités== $\rightarrow$ +/-, mult nb pos ou neg en inversant, mult tàt par termes pos, composer f° stricte croiss ou decroiss en inversant (si pas strict inégalités larges)
 - Min/max d'un trinôme $ax^2+bx+c$ avec $a\ne0$ $\rightarrow$ dérivée nulle en $x=-\frac{b}{2a}$
+- $1^e$ identité Green $\rightarrow$ $\int_\Omega u\Delta v\,dV = \int_{\partial\Omega} u\,\mathbf{n}\cdot\nabla v\,dS - \int_\Omega \nabla u\cdot\nabla v\,dV$
 
 ##### DÉVELOPPEMENTS
 
@@ -72,8 +73,9 @@
 
 - cos ra*cis*me $\Rightarrow$ il dérive négativement (donc sin positif)
 - $\sin t+\cos t=\sqrt{2}\cos\left(t-\frac{\pi}{4}\right)$
-- $Tan(ab)$é, **t** 'est **plus ou moins** **t**om **(b)** é dessus, **hein**? Au **moins** tu ne sera **plus** $t(AB)$assé: $tan(a \pm b)=\frac{tan(a) \pm tan(b)}{1 \mp tan(a)tan(b)}$
+- $Tan(ab)$é, **t** 'est **plus ou moins** **t**om **(b)** é dessus, **hein**? Au **moins** tu ne sera **plus** $t(AB)$assé: $tan(a \pm b)=\dfrac{tan(a) \pm tan(b)}{1 \mp tan(a)tan(b)}$
 - Valeurs cercle trigo : 0,1,2,3,4 diviser par 4, passer à la racine $\rightarrow$ 0, $\dfrac12$, $\dfrac{\sqrt{2}}{2}$, $\dfrac{\sqrt{3}}{2}$, 1
+- Identité d'Euler $\rightarrow$ $e^{iA}-e^{iB} =2ie^{i\frac{A+B}{2}} \sin\left(\frac{A-B}{2}\right)$ très utile!
 
 ### Sommes
 
@@ -121,7 +123,7 @@
 - Carac séquentielle de la limite : $f(x)\rightarrow l$ quand $x\rightarrow a$ $\Leftrightarrow$ $\forall (u_n)$ du domaine telle que $u_n\rightarrow a$ et $u_n\ne a$, on a $f(u_n)\rightarrow l$
 - f $\mathrm{C}(I)$ $\Leftrightarrow$ en tt pt a $\in$ I, f(x)$\rightarrow$ f(a)
 - D $\Rightarrow$ C et D(n) $\Rightarrow$ C(n-1)
-- Arcsin 1-, arccos 2- (un peu + moche): $(\arcsin x)'=\frac{1}{\sqrt{1-x^2}}$, $(\arccos x)'=-\frac{1}{\sqrt{1-x^2}}$
+- Arcsin 1-, arccos 2- (un peu + moche) $\rightarrow$ $(\arcsin x)'=\dfrac{1}{\sqrt{1-x^2}}$, $(\arccos x)'=-\dfrac{1}{\sqrt{1-x^2}}$, et idem $(\arcsin u(x))'=\dfrac{u'(x)}{\sqrt{1-u(x)^2}}$ 
 - C(k) $\Leftrightarrow$ k fois derivable et f(k)(x) C
 - Difféomorphisme $\mathcal{C}^k$ : si $f\in\mathcal{C}^k(I)$ est bijective de $I$ sur $f(I)$ et si $f'$ ne s'annule pas, alors $f^{-1}\in\mathcal{C}^k(f(I))$.
 - $f=O_a(g)$ si $f/g$ est bornée au voisinage de $a$, et $f=o_a(g)$ si $f/g\rightarrow0$ en $a$, en supposant $g\ne0$ au voisinage considéré.

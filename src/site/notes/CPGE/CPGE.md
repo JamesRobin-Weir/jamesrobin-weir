@@ -34,7 +34,7 @@ Pour les concours, voici des fiches méthode, modèles de présentation personne
 ### **Mathématiques PCSI/PC**
 
 - Fiche complète, programme de mathématiques PCSI/PC 2021 : [[CPGE/Fiche Mnemotechnique Maths\|Fiche Mnemotechnique Maths]]
-- [[CPGE/Trigonometry\|Fiche trigonométrie]] pour retrouver l'ensemble des relations
+- [[CPGE/Trigonometry\|Fiche trigonométrie]] pour retrouver facilement l'ensemble des relations
 
 ### **Physique PCSI/PC**
 
@@ -48,4 +48,4 @@ Pour les concours, voici des fiches méthode, modèles de présentation personne
 
 ### **Corrections du contenu**
 
-Pour toute erreur trouvée dans une de mes fiches, ou pour une autre suggestion, contactez moi à l'adresse jamesrobinweir@gmail.com !
+Pour toute erreur trouvée dans une de mes fiches, ou pour une autre suggestion, contactez moi à l'adresse contact@jamesrobinweir.com. 
